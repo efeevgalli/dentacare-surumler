@@ -58,11 +58,17 @@ Windows 10 / 11 (64 bit) · en az 4 GB bellek (8 GB önerilir) · 1 GB disk + r�
 
 ## 🔑 Lisans etkinleştirme
 
-1. Uygulamayı açın; **Lisans etkinleştirme** ekranında bu bilgisayara özel **makine kodu** görünür.
-2. **Kopyala** deyip makine kodunu satıcınıza gönderin.
-3. Size gönderilen **lisans kodunu** (`DCL1.` ile başlar) yapıştırıp **Etkinleştir** deyin.
+1. Satıcınız size `DENT-XXXX-XXXX-XXXX-XXXX` biçiminde kısa bir **lisans kodu** verir.
+2. Uygulamayı açın; **Lisans etkinleştirme** ekranında kodu yazıp **Etkinleştir** deyin.
+3. İnternet **yalnızca bu adımda** gerekir; sonra uygulama internetsiz çalışır. Sunucuya yalnızca lisans kodu, bilgisayar adı ve makine kodu gönderilir; **hasta verisi gönderilmez.**
 
-Lisans kodu yalnızca makine kodunu verdiğiniz bilgisayarda çalışır. Ağ modundaki istemci bilgisayarlar ayrı lisans istemez (lisanstaki bilgisayar sayısı kadar). Süreli lisansın süresi dolarsa **verileriniz silinmez**; yenileme kodu girince devam edersiniz.
+**İnternet yok mu?** Lisans ekranındaki *“İnternetsiz etkinleştirme”* bölümünde görünen **makine kodunu** satıcınıza iletin; gönderilen `DCL1.` ile başlayan kodu yapıştırıp etkinleştirin.
+
+Bir lisans kodu bir bilgisayarda etkinleşir; bilgisayar değiştirirseniz satıcınızdan eski bilgisayarın kaydını kaldırmasını isteyin. Ağ modundaki istemci bilgisayarlar ayrı lisans istemez (lisanstaki bilgisayar sayısı kadar). Süreli lisansın süresi dolarsa **verileriniz silinmez**; satıcınız süreyi uzattığında *Ayarlar → Hakkında → Lisansı çevrim içi yenile* deyin.
+
+## 🔓 Parolamı unuttum
+
+Giriş ekranında **“Parolamı veya kullanıcı adımı unuttum”** → kurulumda verilen **kurtarma kodunu** girin → kullanıcıyı seçip yeni parola belirleyin. Kurtarma kodu da kayıpsa parola sıfırlanamaz; bu, verilerinizin güvenliği içindir.
 
 ## 🗄️ İlk kurulum ve veritabanı
 
