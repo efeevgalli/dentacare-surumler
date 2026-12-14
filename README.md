@@ -68,7 +68,7 @@ Bir lisans kodu bir bilgisayarda etkinleşir; bilgisayar değiştirirseniz satı
 
 ## 🔓 Parolamı unuttum
 
-Giriş ekranında **“Parolamı veya kullanıcı adımı unuttum”** → kurulumda verilen **kurtarma kodunu** girin → kullanıcıyı seçip yeni parola belirleyin. Kurtarma kodu da kayıpsa parola sıfırlanamaz; bu, verilerinizin güvenliği içindir.
+Giriş ekranında **“Parolamı veya kullanıcı adımı unuttum”** → kurulumda verilen **kurtarma kodunu** girin → kullanıcıyı seçip yeni parola belirleyin. Diğer kullanıcıların parolasını yönetici, *Kullanıcılar ve yetkiler* ekranından da sıfırlayabilir. Yönetici parolası ve kurtarma kodu birlikte kaybolursa parola sıfırlanamaz; bu, verilerinizin güvenliği içindir.
 
 ## 🗄️ İlk kurulum ve veritabanı
 
