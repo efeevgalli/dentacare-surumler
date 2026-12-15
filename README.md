@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🦷 DentaCare Klinik Yönetimi – İndirme
+# 🦷 Zenvora Klinik Yönetimi – İndirme
 
 **Diş klinikleri için şifreli, internetsiz çalışan Windows masaüstü uygulaması**
 
-[**⬇️ En son sürümü indir (DentaCare-Kurulum.exe)**](https://github.com/efeevgalli/dentacare-surumler/releases/latest)
+[**⬇️ En son sürümü indir (Zenvora-Kurulum.exe)**](https://github.com/efeevgalli/zenvora-surumler/releases/latest)
 
 ![Gösterge paneli](img/gosterge-paneli.png)
 
@@ -47,14 +47,14 @@ Windows 10 / 11 (64 bit) · en az 4 GB bellek (8 GB önerilir) · 1 GB disk + r�
 
 ## 📥 Kurulum
 
-1. [Sürümler](https://github.com/efeevgalli/dentacare-surumler/releases/latest) sayfasından **`DentaCare-Kurulum-x.y.z.exe`** dosyasını indirin.
+1. [Sürümler](https://github.com/efeevgalli/zenvora-surumler/releases/latest) sayfasından **`Zenvora-Kurulum-x.y.z.exe`** dosyasını indirin.
 2. Çift tıklayın. **SmartScreen uyarısı** çıkarsa (*“Windows bilgisayarınızı korudu”*): **Ek bilgi → Yine de çalıştır.** Kurulum dosyası henüz kod imzalama sertifikasıyla imzalanmamıştır.
 3. İsterseniz dosyanın değiştirilmediğini doğrulayın (PowerShell):
    ```powershell
-   Get-FileHash .\DentaCare-Kurulum-1.1.0.exe
+   Get-FileHash .\Zenvora-Kurulum-1.1.0.exe
    ```
    Çıkan değer, sürüm notlarındaki **SHA-256** ile aynı olmalıdır.
-4. Kurulum klasörünü seçip **Kur** deyin. Masaüstüne **DentaCare** kısayolu eklenir.
+4. Kurulum klasörünü seçip **Kur** deyin. Masaüstüne **Zenvora** kısayolu eklenir.
 
 ## 🔑 Lisans etkinleştirme
 
@@ -106,4 +106,4 @@ Ayarlar → Hakkında → **Güncellemeleri denetle.** Yeni sürüm indirilir, S
 
 ---
 
-<div align="center">© DentaCare · Tüm hakları saklıdır.</div>
+<div align="center">© Zenvora · Tüm hakları saklıdır.</div>
